@@ -168,7 +168,7 @@ Put the following content between the &lt;configuration>...&lt;/configuration> t
 Now format the HDFS
 <pre>Now format the HDFS</pre>
 Now you can start hadoop
-</pre>
+<pre>
 start-all.sh<br>
 jps
 </pre>
