@@ -7,6 +7,7 @@ jdk
 
 ### Dataset
 Yelp dataset: https://www.yelp.com/dataset_challenge/dataset
+<pre>wget https://www.dropbox.com/s/6vkyx2zj0fxyhgc/yelp_dataset_challenge_academic_dataset.tar?dl=0</pre>
 
 ### Cloud Computing Environment
 Using Amazon Web Services(AWS) for cloud computing. <br>
