@@ -179,7 +179,7 @@ stop-all.sh
 </pre>
 
 ### Operation on Hadoop
-Connect to hadoop
+1. Connect to hadoop
 <pre>
 cd to_where_yourkey_resides <br>
 chmod 400 youkey.pem <br>
@@ -188,9 +188,9 @@ su - hduser<br>
 start-all.sh<br>
 jps
 </pre>
-Clone the Git project
+2. Clone the Git project
 <pre>git clone https://github.com/luoxialan/BFR.git</pre>
-Copy the dataset to HDFS
+3. Copy the dataset to HDFS
 <pre>
 # To copy the text files to HDFS <br>
 cd BFR <br>
