@@ -189,4 +189,12 @@ start-all.sh<br>
 jps
 </pre>
 Clone the Git project
-<pre>git clone </pre>
+<pre>git clone https://github.com/luoxialan/BFR.git</pre>
+Copy the dataset to HDFS
+<pre>
+# To copy the text files to HDFS <br>
+cd BFR <br>
+hadoop dfs -copyFromLocal ./dataset /user/hduser/BRF/dataset <br>
+# Now try list the folders
+hadoop dfs –ls <br>
+</pre>
