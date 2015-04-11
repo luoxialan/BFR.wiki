@@ -7,7 +7,7 @@ jdk
 
 ### Dataset
 Yelp dataset: https://www.yelp.com/dataset_challenge/dataset
-<pre>wget https://www.dropbox.com/s/6vkyx2zj0fxyhgc/yelp_dataset_challenge_academic_dataset.tar?dl=0</pre>
+<pre>wget https://www.dropbox.com/s/6vkyx2zj0fxyhgc/yelp_dataset_challenge_academic_dataset.tar</pre>
 
 ### Cloud Computing Environment
 Using Amazon Web Services(AWS) for cloud computing. <br>
@@ -51,11 +51,11 @@ Now we will install hadoop in our instance
 First create dedicated user and group for hadoop
 <pre>
 sudo addgroup hadoop <br>
-sudo adduser --ingroup hadoop hadoopuser <br>
+sudo adduser --ingroup hadoop hduser <br>
 </pre>
 Create SSH key for password-free login
 <pre>
-su – hadoopuser
+su - hduser
 ssh-keygen -t rsa -P "" <br>
 # now add the new key to authorized keys for password-free authentication <br>
 cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys <br>
@@ -78,14 +78,14 @@ wget http://mirror.nus.edu.sg/apache/hadoop/common/hadoop-1.2.1/hadoop-1.2.1.tar
 tar -xzvf hadoop-1.2.1.tar.gz<br>
 mv hadoop-1.2.1 hadoop<br>
 # Change owner of hadoop<br>
-chown -R hadoopuser:hadoop hadoop<br>
+chown -R hduser:hadoop hadoop<br>
 # You can remove the tar.gz file now<br>
 rm hadoop-1.2.1.tar.gz<br>
 </pre>
 Update .bashrc
 <pre>
 # use your editor of choice, edit ~/.bashrc of hduser<br>
-su – hduser<br>
+su - hduser<br>
 vim ~/.bashrc 
 </pre>
 Add the following content to the end of the file
