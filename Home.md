@@ -177,3 +177,16 @@ You can stop Hadoop by typing the following command
 <pre>
 stop-all.sh
 </pre>
+
+### Operation on Hadoop
+Connect to hadoop
+<pre>
+cd to_where_yourkey_resides <br>
+chmod 400 youkey.pem <br>
+ssh –i youkey.pem ubuntu@your_instance_ip<br>
+su - hduser<br>
+start-all.sh<br>
+jps
+</pre>
+Clone the Git project
+<pre>git clone </pre>
