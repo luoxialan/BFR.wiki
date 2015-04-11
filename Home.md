@@ -195,6 +195,6 @@ Copy the dataset to HDFS
 # To copy the text files to HDFS <br>
 cd BFR <br>
 hadoop dfs -copyFromLocal ./dataset /user/hduser/BRF/dataset <br>
-# Now try list the folders
+# Now try list the folders <br>
 hadoop dfs –ls <br>
 </pre>
