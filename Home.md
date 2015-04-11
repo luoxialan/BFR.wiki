@@ -198,3 +198,20 @@ hadoop dfs -copyFromLocal ./dataset /user/hduser/BRF/dataset <br>
 # Now try list the folders <br>
 hadoop dfs –ls <br>
 </pre>
+4. Set up Hadoop Streaming
+<pre>
+# change directory to HADOOP_HOME <br>
+cd /usr/local/hadoop<br>
+# create a link to current directory<br>
+ln -s contrib/streaming/hadoop-streaming-1.2.1.jar ./hadoop-streaming.jar<br>
+</pre>
+5. Run Hadoop Streaming
+<pre> 
+$HADOOP_PREFIX/bin/hadoop jar $HADOOP_PREFIX/hadoop-streaming.jar \ <br>
+-input /user/hduser/BRF/dataset/dataset.json \ <br>
+-output /user/hduser/BRF/streaming-output \  <br>
+-file /BRF/mapper.py \  <br>
+-mapper mapper.py \     <br>
+-file /BRF/reducer.py \ <br>
+-reducer reducer.py     <br>
+</pre>
